@@ -1,7 +1,7 @@
 {
   "client_id": "https://vonjohn574.github.io/oauth-client-metadata/client-metadata.json",
   "client_name": "pi-sandbox Orion (Desirely MCP)",
-  "redirect_uris": ["http://localhost:3334/oauth/callback"],
+  "redirect_uris": ["http://127.0.0.1:3334/oauth/callback", "http://localhost:3334/oauth/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
   "token_endpoint_auth_method": "none",
